@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form and login</title>
+</head>
+<body>
+    <h1>Student Login & Registration</h1>
+    <br>
+    <hr>
+    <!--registration form-->
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+        <label>Email</label><br>
+        <input type="email" placeholder="Enter your email"><br><br>
+        <label>Phone number:</label><br>
+        <input type="number" placeholder="Enter your number"><br><br>
+        <label>Password:</label><br>
+        <input type="password" placeholder="Create your password" required minlength="8"><br><br>
+        <label>Gender:</label>
+        <input type="radio" name="Gender" value="Male" required>Male
+        <input type="radio" name="Gender" value="Female" required>Female
+        <input type="radio" name="Gender" value="others" required>Others<br>
+        <br>
+
+        <label>Date of birth</label><br>
+        <input type="date" name="dob" required ><br>
+        <br>
+
+        <label>Course:</label><br>
+        <select name="Course">
+        <option value=""> Select Course</option>
+        <option>BCA</option>
+        <option>BCs</option>
+        <option>Bac</option>
+        <option>BCOM</option>
+    </select>
+    <br><br>
+
+    <label>Address:</label><br>
+    <textarea name="address"  rows="6" cols="40" placeholder="Enter address"></textarea>
+    <br><br>
+
+    <input type="Checkbox" required>
+    <label>I agree terms and conditions</label>
+    <br><br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+    <br>
+
+        
+    </form>
+
+    <hr>
+    <br>
+    <img src="https://img.freepik.com/premium-vector/back-school-vector-illustration-tree-with-school-related-icons_787461-2156.jpg" alt="my photo" width="300"><br>
+
+    <h1>Login</h1>
+    <br>
+    <label>Email:</label><br>
+    <input type="email" placeholder="Enter your email"><br><br>
+    <label>password:</label><br>
+    <input type="password" placeholder="Create your password"  required minlength="8" required><br><br>
+    <input type="Checkbox" required>
+    <label>Show password</label>
+    <br><br>
+    <button type="submit">Sign in</button>
+    <br>
+
+    <footer>Forgot</footer>
+     <nav>
+        <a href="#">Username/</a>
+        <a href="#">Password</a>
+         <footer>Dont have an account?</footer>
+         <a href="#">Sign up</a>
+    </nav>
+   
+    
+
+
+
+</body>
+</html>
